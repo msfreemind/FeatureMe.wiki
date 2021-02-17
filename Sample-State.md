@@ -21,6 +21,46 @@
         authorId: 11,
       }
     },
+    reactions: {
+      27: {
+        id: 27,
+        user_id: 5,
+        video_id: 44,
+        dislike: false
+      },
+      55: {
+        id: 2,
+        user_id: 74,
+        video_id: 20,
+        dislike: true
+      },
+      112: {
+        id: 33,
+        user_id: 81,
+        video_id: 43,
+        dislike: false
+      }
+    },
+    comments: {
+      3: {
+        id: 17,
+        text: "How did you get up so high at 1:34?",
+        user_id: 35,
+        video_id: 22
+      },
+      42: {
+        id: 14,
+        text: "I love this! The bass is excellent.",
+        user_id: 8,
+        video_id: 18
+      },
+      11: {
+        id: 52,
+        text: "Audio quality isn't the greatest",
+        user_id: 21,
+        video_id: 3
+      }
+    },
     users: {
       11: {
         id: 11,
