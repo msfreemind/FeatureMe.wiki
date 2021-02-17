@@ -2,6 +2,6 @@ Welcome to the FeatureMe wiki!
 # FeatureMe Design Documents
 * [MVP List](https://github.com/msfreemind/FeatureMe/wiki/MVP-List)
 * [Schema](https://github.com/msfreemind/FeatureMe/wiki/Schema)
-* Sample State
+* [Sample State](https://github.com/msfreemind/FeatureMe/wiki/Sample-State)
 * Frontend Routes and Components
 * Backend Routes``
