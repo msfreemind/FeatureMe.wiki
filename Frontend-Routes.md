@@ -1,0 +1,20 @@
+# Frontend Routes and Components
+* `/`
+  * `Splash`
+* `/login`
+  * `SessionForm`
+* `/signup`
+  * `SessionForm`
+* `/feed`
+  * `VideoIndex`
+    * `VideoIndexItem`
+* `/users/:userId`
+  * `ProfileComponent`
+  * `VideoIndex`
+    * `VideoIndexItem`
+* `/videos/new`
+  * `VideoForm`
+* `/video/:videoId`
+  * `VideoShow`
+* `/videos/:videoId/edit`
+  * `VideoForm`
