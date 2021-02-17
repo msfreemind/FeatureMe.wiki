@@ -6,7 +6,7 @@
 ## API Endpoints
 
 ### `users`
-* `GET /api/users - returns the user information of displayed videos and for the User Search feature`
+* `GET /api/users/Lid - returns user profile information and submitted videos`
 * `POST /api/users - sign up`
 
 ### `session`
