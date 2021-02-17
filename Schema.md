@@ -42,6 +42,7 @@ column name | data type | details
 column name | data type | details
 --- |:---:| ---
 `id` | integer | not null, primary key
+`text` | text | not null
 `user_id` | integer | not null, indexed, foreign key
 `video_id` | integer | not null, indexed, foreign key
 `created_at` | datetime | not null
