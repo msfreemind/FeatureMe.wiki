@@ -6,8 +6,10 @@
 * `/signup`
   * `SessionForm`
 * `/feed`
-  * `VideoIndex`
-    * `VideoIndexItem`
+  * `Search`
+    * `FilterForm`
+    * `VideoIndex`
+      * `VideoIndexItem`
 * `/users/:userId`
   * `ProfileComponent`
   * `VideoIndex`
