@@ -5,18 +5,21 @@
       1: {
         id: 1,
         title: "Highlights from my Paris trip",
+        description: "I had a great time in Paris. Thought I'd share some of the highlights!",
         url: "",
         authorId: 11,
       },
       2: {
         id: 2,
         title: "My thoughts on Aristotle's ethics",
+        description: "This is my own impressions of the some of his ethics, especially Aristotle's views on pride",
         url: "",
         authorId: 25,
       },
       3: {
         id: 3,
         title: "Is this a Bluejay?",
+        description: "Spotted in my backyard today",
         url: "",
         authorId: 11,
       }
