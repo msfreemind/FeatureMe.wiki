@@ -8,7 +8,7 @@
         description: "I had a great time in Paris. Thought I'd share some of the highlights!",
         videoUrl: "",
         thumbnailUrl: "",
-        authorId: 11,
+        author: "Sarah",
       },
       2: {
         id: 2,
@@ -16,7 +16,7 @@
         description: "This is my own impressions of the some of his ethics, especially Aristotle's views on pride",
         videoUrl: "",
         thumbnailUrl: "",
-        authorId: 25,
+        author: "iceman",
       },
       3: {
         id: 3,
@@ -24,7 +24,7 @@
         description: "Spotted in my backyard today",
         videoUrl: "",
         thumbnailUrl: "",
-        authorId: 11,
+        author: "rick134",
       }
     },
     reactions: {
