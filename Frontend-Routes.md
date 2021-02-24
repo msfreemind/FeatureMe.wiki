@@ -15,8 +15,8 @@
   * `VideoIndex`
     * `VideoIndexItem`
 * `/videos/new`
-  * `VideoForm`
+  * `VideoSubmit`
 * `/video/:videoId`
   * `VideoShow`
-* `/videos/:videoId/edit`
-  * `VideoForm`
+* `/videos/edit/:videoId`
+  * `VideoEdit`
