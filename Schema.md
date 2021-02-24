@@ -36,6 +36,8 @@ column name | data type | details
 
 * `user_id` references `users`
 * `video_id` references `videos`
+* index on `user_id`
+* index on `video_id`
 * index on `[:video_id, :user_id], unique: true`
 
 ## `comments`
