@@ -32,19 +32,19 @@
         id: 27,
         user_id: 5,
         video_id: 44,
-        dislike: false
+        like: false
       },
       55: {
         id: 2,
         user_id: 74,
         video_id: 20,
-        dislike: true
+        like: true
       },
       112: {
         id: 33,
         user_id: 81,
         video_id: 43,
-        dislike: false
+        like: false
       }
     },
     comments: {
