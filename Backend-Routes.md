@@ -21,8 +21,7 @@
 * `DELETE /api/videos/:id - remove a video`
 
 ### `reactions`
-* `POST /api/reactions - like/dislike a video`
-* `DELETE /api/reactions/:id - remove like/dislike from video`
+* `POST /api/reactions - add or remove a like/dislike from a video`
 
 ### `comments`
 * `POST /api/comments - comment on a video`
