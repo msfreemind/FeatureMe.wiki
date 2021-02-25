@@ -1,15 +1,13 @@
 ## Frontend Routes
 * `/`
-  * `Splash`
-* `/login`
-  * `SessionForm`
-* `/signup`
-  * `SessionForm`
-* `/feed`
   * `Search`
     * `FilterForm`
     * `VideoIndex`
       * `VideoIndexItem`
+* `/login`
+  * `SessionForm`
+* `/signup`
+  * `SessionForm`
 * `/users/:userId`
   * `ProfileComponent`
   * `VideoIndex`
