@@ -8,10 +8,6 @@
   * `SessionForm`
 * `/signup`
   * `SessionForm`
-* `/users/:userId`
-  * `ProfileComponent`
-  * `VideoIndex`
-    * `VideoIndexItem`
 * `/videos/new`
   * `VideoSubmit`
 * `/video/:videoId`
